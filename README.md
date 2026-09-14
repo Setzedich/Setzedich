@@ -23,7 +23,8 @@ class MarlonMolina:
     def __init__(self):
         self.role     = "Cybernetics Engineering Student"
         self.focus    = "Computer Systems"
-        self.language = ["C", "C++", "Python", "Java", "JavaScript", "SQLite"]
+        self.language = ["C", "C++", "Python", "Java", "JavaScript",
+                         "Linux", "MongoDB", "Oracle SQL Developer", "SQLite"]
         self.passion  = ["Competitive Programming",
                          "Algorithms & Data Structures",
                          "Software Development"]
@@ -256,7 +257,11 @@ me.say_hi()
 <br>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,sqlite,github,vscode&perline=8" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,linux,mongodb,sqlite,github,vscode&perline=10" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-007ACC?style=for-the-badge&labelColor=0D1117" alt="Oracle SQL Developer" />
 </p>
 
 <br>
