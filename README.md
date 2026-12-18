@@ -170,8 +170,8 @@ me.say_hi()
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Setzedich&custom_title=GitHub%20Stats&show_icons=true&card_width=448&line_height=25&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&icon_color=69B3E7&ring_color=5497CC&text_color=D5E5F4" width="57%" alt="Marlon Molina — GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&layout=compact&langs_count=4&hide=html,css&card_width=322&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&text_color=D5E5F4" width="41%" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Setzedich&custom_title=GitHub%20Stats&show_icons=true&card_width=448&line_height=33&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&icon_color=69B3E7&ring_color=5497CC&text_color=D5E5F4" width="54%" alt="Marlon Molina — GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&langs_count=4&hide=html,css&card_width=368&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&text_color=D5E5F4" width="44%" alt="Most used languages" />
 </p>
 
 <p align="center">
