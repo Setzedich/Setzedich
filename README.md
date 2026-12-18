@@ -1,33 +1,29 @@
 <!-- WAVE TOP -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:007ACC,100:1F2937&height=135&section=header&text=Marlon%20Molina&fontSize=42&fontColor=F0F6FC&fontAlignY=55&animation=fadeIn&desc=Cybernetics%20Engineering%20in%20Computer%20Systems&descAlignY=78&descSize=14&descColor=C9D1D9" width="100%"/>
-
-<br>
+<img src="./profile-assets/header.svg" width="100%" alt="Marlon Molina — Cybernetics Engineering in Computer Systems" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=900&color=4FC3F7&center=true&vCenter=true&width=750&lines=Cybernetics+Engineering+in+Computer+Systems;Competitive+Programmer+%7C+Algorithms+%26+Data+Structures;Building+real+software%2C+constantly+improving.;Problem+Solver+%7C+Systems+Thinker+%7C+Lifelong+Learner" />
+  <img src="./profile-assets/intro.svg" width="714" alt="Cybernetics Engineering in Computer Systems • Competitive Programmer | Algorithms &amp; Data Structures • Building real software, constantly improving. • Problem Solver | Systems Thinker | Lifelong Learner" />
 </p>
-
-<br>
-
----
 
 <!-- ABOUT ME -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=900&color=4FC3F7&center=true&vCenter=true&width=500&lines=%3E+ABOUT+ME" />
+  <img src="./profile-assets/about.svg" width="780" alt="ABOUT ME" />
 </p>
-
-<br>
 
 ```python
 class MarlonMolina:
     def __init__(self):
         self.role     = "Cybernetics Engineering Student"
         self.focus    = "Computer Systems"
-        self.language = ["C", "C++", "Python", "Java", "JavaScript",
-                         "Linux", "MongoDB", "Oracle SQL Developer", "SQLite"]
-        self.passion  = ["Competitive Programming",
-                         "Algorithms & Data Structures",
-                         "Software Development"]
+        self.language = [
+            "C", "C++", "Python", "Java", "JavaScript",
+            "Linux", "MongoDB", "Oracle SQL Developer", "SQLite"
+        ]
+        self.passion  = [
+            "Competitive Programming",
+            "Algorithms & Data Structures",
+            "Software Development"
+        ]
 
     def say_hi(self):
         print("Thanks for stopping by! Let's build something great.")
@@ -37,280 +33,166 @@ me.say_hi()
 ```
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=13&duration=2600&pause=1200&color=8B949E&center=true&vCenter=true&width=700&lines=%24+specialties+%3D+%5BAlgorithms%2C+Data+Structures%2C+Software+Development%5D;%24+mindset+%3D+%22Build.+Learn.+Improve.%22" />
+  <img src="./profile-assets/mindset.svg" width="760" alt="$ specialties = [Algorithms, Data Structures, Software Development] • $ mindset = &quot;Build. Learn. Improve.&quot;" />
 </p>
 
-<table align="center" border="0" cellspacing="0" cellpadding="4">
+<table align="center" width="100%">
   <tr>
-    <td align="right"><code>role</code></td>
+    <td align="center" width="18%"><code>role</code></td>
     <td><b>Cybernetics Engineering Student</b> — Computer Systems focus</td>
   </tr>
   <tr>
-    <td align="right"><code>profile</code></td>
+    <td align="center" width="18%"><code>profile</code></td>
     <td><b>Competitive Programmer</b> with strong algorithmic foundations</td>
   </tr>
   <tr>
-    <td align="right"><code>interest</code></td>
+    <td align="center" width="18%"><code>interest</code></td>
     <td>Problem solving, software systems, and computational thinking</td>
   </tr>
   <tr>
-    <td align="right"><code>focus</code></td>
+    <td align="center" width="18%"><code>focus</code></td>
     <td><b>Data structures, algorithms, and software development</b></td>
   </tr>
   <tr>
-    <td align="right"><code>mindset</code></td>
+    <td align="center" width="18%"><code>mindset</code></td>
     <td>Constantly learning and improving through real technical challenges</td>
   </tr>
 </table>
 
 <br>
 
----
-
 <!-- FEATURED PROJECTS -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=900&color=4FC3F7&center=true&vCenter=true&width=650&lines=%3E+FEATURED+PROJECTS" />
+  <img src="./profile-assets/projects.svg" width="780" alt="FEATURED PROJECTS" />
 </p>
 
-<br>
-
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+<table width="100%" align="center">
   <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/Setzedich/Quantum-voice-classifier">
-        <img src="https://raw.githubusercontent.com/Setzedich/Quantum-voice-classifier/main/quantum-voice-classifier-banner.png" width="100%" alt="Quantum Voice Classifier"/>
-      </a>
+    <td width="41%" valign="middle" align="center">
+      <a href="https://github.com/Setzedich/Quantum-voice-classifier"><img src="https://raw.githubusercontent.com/Setzedich/Quantum-voice-classifier/main/quantum-voice-classifier-banner.png" width="100%" alt="Quantum Voice Classifier" /></a>
     </td>
-    <td width="58%" valign="middle" align="center">
-      <h3 align="center">Quantum Voice Classifier</h3>
-      <p align="center">
-        Python and Streamlit application for voice classification using audio processing,
-        MFCC features, and a quantum machine learning model with PennyLane.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-007ACC?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-1F2937?style=flat-square&logo=streamlit&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/PennyLane-0D1117?style=flat-square&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/Quantum%20ML-007ACC?style=flat-square&logoColor=white"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Setzedich/Quantum-voice-classifier">
-          <img src="https://img.shields.io/badge/View%20Repository-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-        </a>
-      </p>
+    <td width="59%" valign="middle" align="left">
+      <h3>Quantum Voice Classifier</h3>
+      <p>Python and Streamlit application for voice classification using audio processing, MFCC features, and a quantum machine learning model with PennyLane.</p>
+      <p><code>Python</code> <code>Streamlit</code> <code>PennyLane</code> <code>Quantum ML</code></p>
+      <a href="https://github.com/Setzedich/Quantum-voice-classifier"><img src="./profile-assets/repo.svg" alt="View Repository" /></a>
     </td>
   </tr>
 </table>
 
-<br>
-
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+<table width="100%" align="center">
   <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/Setzedich/Artemis-mission-simulation">
-        <img src="https://raw.githubusercontent.com/Setzedich/Artemis-mission-simulation/main/artemiswall.png" width="100%" alt="Artemis Mission Simulation"/>
-      </a>
+    <td width="41%" valign="middle" align="center">
+      <a href="https://github.com/Setzedich/Artemis-mission-simulation"><img src="https://raw.githubusercontent.com/Setzedich/Artemis-mission-simulation/main/artemiswall.png" width="100%" alt="Artemis Mission Simulation" /></a>
     </td>
-    <td width="58%" valign="middle" align="center">
-      <h3 align="center">Artemis Mission Simulation</h3>
-      <p align="center">
-        Interactive Artemis II mission simulator built with Python and Streamlit.
-        It models a free-return lunar trajectory using parametric cubic splines,
-        providing 3D/2D visualizations, real-time telemetry, orbital controls,
-        and CSV export of mission data.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-007ACC?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Streamlit-1F2937?style=flat-square&logo=streamlit&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/Plotly-0D1117?style=flat-square&logo=plotly&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/NumPy-007ACC?style=flat-square&logo=numpy&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Numerical%20Methods-1F2937?style=flat-square&logoColor=4FC3F7"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Setzedich/Artemis-mission-simulation">
-          <img src="https://img.shields.io/badge/View%20Repository-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-        </a>
-      </p>
+    <td width="59%" valign="middle" align="left">
+      <h3>Artemis Mission Simulation</h3>
+      <p>Interactive Artemis II mission simulator built with Python and Streamlit. It models a free-return lunar trajectory using parametric cubic splines, providing 3D/2D visualizations, real-time telemetry, orbital controls, and CSV export of mission data.</p>
+      <p><code>Python</code> <code>Streamlit</code> <code>Plotly</code> <code>NumPy</code> <code>Numerical Methods</code></p>
+      <a href="https://github.com/Setzedich/Artemis-mission-simulation"><img src="./profile-assets/repo.svg" alt="View Repository" /></a>
     </td>
   </tr>
 </table>
-
-<br>
 
 <details align="center">
-  <summary>
-    <b>View More Projects</b>
-  </summary>
+  <summary><b>View More Projects</b></summary>
 
 <br>
 
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+<table width="100%" align="center">
   <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/Setzedich/MAHA">
-        <img src="https://raw.githubusercontent.com/Setzedich/MAHA/master/mahawall.png" width="100%" alt="MAHA Project"/>
-      </a>
+    <td width="41%" valign="middle" align="center">
+      <a href="https://github.com/Setzedich/MAHA"><img src="https://raw.githubusercontent.com/Setzedich/MAHA/master/mahawall.png" width="100%" alt="MAHA — Academic Risk Detection System" /></a>
     </td>
-    <td width="58%" valign="middle" align="center">
-      <h3 align="center">MAHA — Academic Risk Detection System</h3>
-      <p align="center">
-        Data-driven software designed to identify student dropout risk
-        in engineering programs. Includes algorithmic analysis and a graphical
-        interface for personalized academic support.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-007ACC?style=flat-square&logo=python&logoColor=white"/>
-        <img src="https://img.shields.io/badge/PySide6-1F2937?style=flat-square&logo=qt&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/Algorithms-0D1117?style=flat-square&logo=thealgorithms&logoColor=4FC3F7"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Setzedich/MAHA">
-          <img src="https://img.shields.io/badge/View%20Repository-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-        </a>
-      </p>
+    <td width="59%" valign="middle" align="left">
+      <h3>MAHA — Academic Risk Detection System</h3>
+      <p>Data-driven software designed to identify student dropout risk in engineering programs. Includes algorithmic analysis and a graphical interface for personalized academic support.</p>
+      <p><code>Python</code> <code>PySide6</code> <code>Algorithms</code></p>
+      <a href="https://github.com/Setzedich/MAHA"><img src="./profile-assets/repo.svg" alt="View Repository" /></a>
     </td>
   </tr>
 </table>
 
-<br>
-
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+<table width="100%" align="center">
   <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/Setzedich/MAURICIO-SALTA-MUROS-">
-        <img src="https://raw.githubusercontent.com/Setzedich/MAURICIO-SALTA-MUROS-/main/backgrounds/maurico%20github.png" width="100%" alt="Mauricio el Salta Muros"/>
-      </a>
+    <td width="41%" valign="middle" align="center">
+      <a href="https://github.com/Setzedich/MAURICIO-SALTA-MUROS-"><img src="https://raw.githubusercontent.com/Setzedich/MAURICIO-SALTA-MUROS-/main/backgrounds/maurico%20github.png" width="100%" alt="Mauricio el Salta Muros" /></a>
     </td>
-    <td width="58%" valign="middle" align="center">
-      <h3 align="center">Mauricio el Salta Muros</h3>
-      <p align="center">
-        2D pixel-art platformer inspired by classic arcade games, developed in C.
-        Focused on game logic, collision handling, animations, and level progression,
-        with Mexican culture–inspired visuals and music.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/C-007ACC?style=flat-square&logo=c&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Raylib-1F2937?style=flat-square&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/Game%20Development-0D1117?style=flat-square&logo=unity&logoColor=4FC3F7"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Setzedich/MAURICIO-SALTA-MUROS-">
-          <img src="https://img.shields.io/badge/View%20Repository-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-        </a>
-      </p>
+    <td width="59%" valign="middle" align="left">
+      <h3>Mauricio el Salta Muros</h3>
+      <p>2D pixel-art platformer inspired by classic arcade games, developed in C. Focused on game logic, collision handling, animations, and level progression, with Mexican culture–inspired visuals and music.</p>
+      <p><code>C</code> <code>Raylib</code> <code>Game Development</code></p>
+      <a href="https://github.com/Setzedich/MAURICIO-SALTA-MUROS-"><img src="./profile-assets/repo.svg" alt="View Repository" /></a>
     </td>
   </tr>
 </table>
 
-<br>
-
-<table align="center" width="100%" border="0" cellspacing="0" cellpadding="12">
+<table width="100%" align="center">
   <tr>
-    <td width="42%" align="center">
-      <a href="https://github.com/Setzedich/Mexican-Japanese-restaurant-interface">
-        <img src="https://raw.githubusercontent.com/Setzedich/Mexican-Japanese-restaurant-interface/main/restaurantewall.png" width="100%" alt="Mexican-Japanese Restaurant Interface"/>
-      </a>
+    <td width="41%" valign="middle" align="center">
+      <a href="https://github.com/Setzedich/Mexican-Japanese-restaurant-interface"><img src="https://raw.githubusercontent.com/Setzedich/Mexican-Japanese-restaurant-interface/main/restaurantewall.png" width="100%" alt="Mexican-Japanese Restaurant Interface" /></a>
     </td>
-    <td width="58%" valign="middle" align="center">
-      <h3 align="center">Mexican-Japanese Restaurant Interface</h3>
-      <p align="center">
-        Java Swing desktop application for managing a Mexican-Japanese restaurant.
-        Includes customer, employee, and administrator panels, menu visualization,
-        shopping cart functionality, order management, SQLite database connection,
-        and multimedia support.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Java-007ACC?style=flat-square&logo=openjdk&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Java%20Swing-1F2937?style=flat-square&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=4FC3F7"/>
-        <img src="https://img.shields.io/badge/JDBC-007ACC?style=flat-square&logoColor=white"/>
-        <img src="https://img.shields.io/badge/Desktop%20App-1F2937?style=flat-square&logoColor=4FC3F7"/>
-      </p>
-      <p align="center">
-        <a href="https://github.com/Setzedich/Mexican-Japanese-restaurant-interface">
-          <img src="https://img.shields.io/badge/View%20Repository-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-        </a>
-      </p>
+    <td width="59%" valign="middle" align="left">
+      <h3>Mexican-Japanese Restaurant Interface</h3>
+      <p>Java Swing desktop application for managing a Mexican-Japanese restaurant. Includes customer, employee, and administrator panels, menu visualization, shopping cart functionality, order management, SQLite database connection, and multimedia support.</p>
+      <p><code>Java</code> <code>Java Swing</code> <code>SQLite</code> <code>JDBC</code> <code>Desktop App</code></p>
+      <a href="https://github.com/Setzedich/Mexican-Japanese-restaurant-interface"><img src="./profile-assets/repo.svg" alt="View Repository" /></a>
     </td>
   </tr>
 </table>
-
-<br>
 
 <p align="center">
-  <a href="https://github.com/Setzedich?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Repositories-007ACC?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117"/>
-  </a>
+  <a href="https://github.com/Setzedich?tab=repositories"><img src="./profile-assets/all.svg" alt="View All Repositories" /></a>
 </p>
 
 </details>
 
 <br>
 
----
-
 <!-- TECHNOLOGIES -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=900&color=4FC3F7&center=true&vCenter=true&width=550&lines=%3E+TECHNOLOGIES" />
-</p>
-
-<br>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,linux,mongodb,sqlite,github,vscode&perline=10" />
+  <img src="./profile-assets/tech.svg" width="780" alt="TECHNOLOGIES" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-007ACC?style=for-the-badge&labelColor=0D1117" alt="Oracle SQL Developer" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,linux,mongodb,sqlite,github,vscode&theme=dark&perline=10" width="580" alt="C, C++, Python, Java, JavaScript, Linux, MongoDB, SQLite, GitHub, VS Code" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-11548C?style=for-the-badge" alt="Oracle SQL Developer" />
 </p>
 
 <br>
-
----
 
 <!-- ACTIVITY & STATS -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2500&pause=900&color=4FC3F7&center=true&vCenter=true&width=650&lines=%3E+ACTIVITY+%26+STATS" />
+  <img src="./profile-assets/stats.svg" width="780" alt="ACTIVITY &amp; STATS" />
 </p>
 
-<br>
-
 <p align="center">
-  <img height="160px" src="https://github-readme-stats.vercel.app/api?username=Setzedich&show_icons=true&theme=github_dark&hide_border=true&title_color=4FC3F7&icon_color=007ACC&text_color=C9D1D9&bg_color=0D1117&cache_seconds=1800" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Setzedich&custom_title=GitHub%20Stats&show_icons=true&card_width=448&line_height=25&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&icon_color=69B3E7&ring_color=5497CC&text_color=D5E5F4" width="448" alt="Marlon Molina — GitHub stats" />
   &nbsp;
-  <img height="160px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&layout=compact&theme=github_dark&hide_border=true&title_color=4FC3F7&text_color=C9D1D9&bg_color=0D1117&cache_seconds=1800&hide=html,css" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&layout=compact&langs_count=4&hide=html,css&card_width=322&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&text_color=D5E5F4" width="322" alt="Most used languages" />
 </p>
-
-<br>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Setzedich&theme=github-dark-blue&hide_border=true&stroke=30363D&ring=007ACC&fire=4FC3F7&currStreakLabel=4FC3F7&background=0D1117&sideLabels=C9D1D9&dates=8B949E" />
+  <img src="https://streak-stats.demolab.com/?user=Setzedich&card_width=782&card_height=186&hide_border=true&border_radius=14&background=0B192C&stroke=23486C&ring=5497CC&fire=99D0F5&currStreakLabel=99D0F5&currStreakNum=F6FAFF&sideNums=F6FAFF&sideLabels=D5E5F4&dates=A6BFD9" width="782" alt="GitHub contribution streak" />
 </p>
-
-<br>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Setzedich&bg_color=0D1117&color=C9D1D9&line=007ACC&point=4FC3F7&area=true&area_color=007ACC&hide_border=true" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Setzedich&bg_color=0B192C&color=BCD5EB&line=5497CC&point=99D0F5&area=true&area_color=21699F&hide_border=true&radius=14" width="782" alt="GitHub contribution activity" />
 </p>
 
 <br>
 
----
-
-<!-- CONNECT -->
+<!-- CONNECT WITH ME -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=900&color=4FC3F7&center=true&vCenter=true&width=600&lines=%3E+CONNECT+WITH+ME" />
+  <img src="./profile-assets/contact.svg" width="780" alt="CONNECT WITH ME" />
 </p>
-
-<br>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/marlon-molina-rodriguez/">
-    <img src="https://img.shields.io/badge/LinkedIn-Marlon%20Molina-007ACC?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" />
-  </a>
+  <a href="https://www.linkedin.com/in/marlon-molina-rodriguez/"><img src="./profile-assets/linkedin.svg" alt="LinkedIn / Marlon Molina" /></a>
 </p>
-
-<br>
 
 <!-- WAVE BOTTOM -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,45:007ACC,100:0D1117&height=100&section=footer&animation=fadeIn" width="100%"/>
+<img src="./profile-assets/footer.svg" width="100%" alt="" />
