@@ -155,11 +155,7 @@ me.say_hi()
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,linux,mongodb,sqlite,github,vscode&theme=dark&perline=10" width="580" alt="C, C++, Python, Java, JavaScript, Linux, MongoDB, SQLite, GitHub, VS Code" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Oracle%20SQL%20Developer-11548C?style=for-the-badge" alt="Oracle SQL Developer" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,linux,mongodb,sqlite&theme=dark&perline=8" width="464" alt="C, C++, Python, Java, JavaScript, Linux, MongoDB, SQLite" />
 </p>
 
 <br>
