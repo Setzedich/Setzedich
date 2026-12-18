@@ -170,17 +170,16 @@ me.say_hi()
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Setzedich&custom_title=GitHub%20Stats&show_icons=true&card_width=448&line_height=25&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&icon_color=69B3E7&ring_color=5497CC&text_color=D5E5F4" width="448" alt="Marlon Molina — GitHub stats" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&layout=compact&langs_count=4&hide=html,css&card_width=322&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&text_color=D5E5F4" width="322" alt="Most used languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Setzedich&custom_title=GitHub%20Stats&show_icons=true&card_width=448&line_height=25&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&icon_color=69B3E7&ring_color=5497CC&text_color=D5E5F4" width="57%" alt="Marlon Molina — GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Setzedich&layout=compact&langs_count=4&hide=html,css&card_width=322&hide_border=true&border_radius=14&bg_color=0B192C&title_color=99D0F5&text_color=D5E5F4" width="41%" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Setzedich&card_width=782&card_height=186&hide_border=true&border_radius=14&background=0B192C&stroke=23486C&ring=5497CC&fire=99D0F5&currStreakLabel=99D0F5&currStreakNum=F6FAFF&sideNums=F6FAFF&sideLabels=D5E5F4&dates=A6BFD9" width="782" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com/?user=Setzedich&card_width=782&card_height=186&hide_border=true&border_radius=14&background=0B192C&stroke=23486C&ring=5497CC&fire=99D0F5&currStreakLabel=99D0F5&currStreakNum=F6FAFF&sideNums=F6FAFF&sideLabels=D5E5F4&dates=A6BFD9" width="99%" alt="GitHub contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Setzedich&bg_color=0B192C&color=BCD5EB&line=5497CC&point=99D0F5&area=true&area_color=21699F&hide_border=true&radius=14" width="782" alt="GitHub contribution activity" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Setzedich&bg_color=0B192C&color=BCD5EB&line=5497CC&point=99D0F5&area=true&area_color=21699F&hide_border=true&radius=14" width="99%" alt="GitHub contribution activity" />
 </p>
 
 <br>
